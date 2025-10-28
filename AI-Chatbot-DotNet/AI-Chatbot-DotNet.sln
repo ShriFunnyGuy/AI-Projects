@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AI-Chatbot-DotNet", "AI-Chatbot-DotNet\AI-Chatbot-DotNet.csproj", "{2DB0F2DB-9485-95DE-0CD2-200CA2624442}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2DB0F2DB-9485-95DE-0CD2-200CA2624442}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2DB0F2DB-9485-95DE-0CD2-200CA2624442}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2DB0F2DB-9485-95DE-0CD2-200CA2624442}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2DB0F2DB-9485-95DE-0CD2-200CA2624442}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1D3E1BBB-926C-4243-92BE-A73B026A4F82}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\ShriData\\ATProjects\\AI-Projects\\AI-Chatbot-DotNet\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB0F2DB-9485-95DE-0CD2-200CA2624442}|AI-Chatbot-DotNet\\AI-Chatbot-DotNet.csproj|c:\\shridata\\atprojects\\ai-projects\\ai-chatbot-dotnet\\ai-chatbot-dotnet\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{2DB0F2DB-9485-95DE-0CD2-200CA2624442}|AI-Chatbot-DotNet\\AI-Chatbot-DotNet.csproj|solutionrelative:ai-chatbot-dotnet\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shrinivas\\AppData\\Roaming\\Microsoft\\UserSecrets\\a028add2-dedb-4ebe-aa8e-7c648c732151\\secrets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 15,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "secrets.json",
+              "DocumentMoniker": "C:\\Users\\shrinivas\\AppData\\Roaming\\Microsoft\\UserSecrets\\a028add2-dedb-4ebe-aa8e-7c648c732151\\secrets.json",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Users\\shrinivas\\AppData\\Roaming\\Microsoft\\UserSecrets\\a028add2-dedb-4ebe-aa8e-7c648c732151\\secrets.json",
+              "ToolTip": "C:\\Users\\shrinivas\\AppData\\Roaming\\Microsoft\\UserSecrets\\a028add2-dedb-4ebe-aa8e-7c648c732151\\secrets.json",
+              "RelativeToolTip": "..\\..\\..\\..\\Users\\shrinivas\\AppData\\Roaming\\Microsoft\\UserSecrets\\a028add2-dedb-4ebe-aa8e-7c648c732151\\secrets.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAB2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-28T18:41:02.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\ShriData\\ATProjects\\AI-Projects\\AI-Chatbot-DotNet\\AI-Chatbot-DotNet\\README.md",
+              "RelativeDocumentMoniker": "AI-Chatbot-DotNet\\README.md",
+              "ToolTip": "C:\\ShriData\\ATProjects\\AI-Projects\\AI-Chatbot-DotNet\\AI-Chatbot-DotNet\\README.md",
+              "RelativeToolTip": "AI-Chatbot-DotNet\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-10-28T18:34:25.152Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
